@@ -1,0 +1,59 @@
+python bgp.py        
+Authenticating to Catalyst Center...
+
+=== INVENTORY DEVICES ===
+- hostname: sw1 | mgmt IP: 10.10.20.175
+- hostname: sw2 | mgmt IP: 10.10.20.176
+- hostname: sw3 | mgmt IP: 10.10.20.177
+- hostname: sw4 | mgmt IP: 10.10.20.178
+=========================
+
+
+=== AVAILABLE TEMPLATES ===
+- Project: Test project | Template: BGP | templateId: 877bd5d8-0897-4cfd-9aa3-53c8be041d6a
+- Project: Onboarding Configuration | Template: DMVPN Hub for Cloud Router- System Default | templateId: 0072e667-6aaf-4395-8714-48c0d553ff1d
+- Project: Cloud DayN Templates | Template: DMVPN Spoke for Branch Router - System Default | templateId: 733a3eda-76b6-475e-8cbb-7f6ca4341724
+- Project: Cloud DayN Templates | Template: DMVPN for Cloud Router - System Default | templateId: b02ad8ab-2182-4683-9a76-8f1d070501bd
+- Project: Onboarding Configuration | Template: IPsec 1 Branch for Cloud Router - System Default | templateId: 63fc2409-9a14-471a-9798-4aeff589e020
+- Project: Onboarding Configuration | Template: IPsec 2 Branch for Cloud Router - System Default | templateId: d041dc75-4cf7-4087-8eb8-d7f2287da5e6
+- Project: Cloud DayN Templates | Template: IPsec for Branch Router - System Default | templateId: c96a061d-96d1-40a7-bf04-5a5d2d483e11
+- Project: Cloud DayN Templates | Template: IPsec for Cloud Router - System Default | templateId: 7a7b44d3-49a4-42e0-a502-38dd5df5a602
+- Project: Test project | Template: OSPF | templateId: bd825f7f-ca95-4bb0-92b5-70ebaea856ea
+===========================
+
+Template ID: 877bd5d8-0897-4cfd-9aa3-53c8be041d6a
+
+Deploying to sw1 (10.10.20.175)...
+{
+  "deploymentId": "Deployment of  Template: 877bd5d8-0897-4cfd-9aa3-53c8be041d6a.ApplicableTargets: [10.10.20.175]Template Deployemnt Id: 3eb50a8e-2ef5-4aeb-ac4a-0e2f57f3c1e2",
+  "startTime": "",
+  "endTime": "",
+  "duration": "0 seconds"
+}
+
+Deploying to sw2 (10.10.20.176)...
+{
+  "deploymentId": "Deployment of  Template: 877bd5d8-0897-4cfd-9aa3-53c8be041d6a.ApplicableTargets: [10.10.20.176]Template Deployemnt Id: 07f44369-9cac-4714-a785-de39617ae9fb",
+  "startTime": "",
+  "endTime": "",
+  "duration": "0 seconds"
+}
+
+Deploying to sw3 (10.10.20.177)...
+{
+  "deploymentId": "Deployment of  Template: 877bd5d8-0897-4cfd-9aa3-53c8be041d6a.ApplicableTargets: [10.10.20.177]Template Deployemnt Id: 764705df-18a5-4f34-bb4c-91861f01b2c6",
+  "startTime": "",
+  "endTime": "",
+  "duration": "0 seconds"
+}
+
+Deploying to sw4 (10.10.20.178)...
+{
+  "deploymentId": "Deployment of  Template: 877bd5d8-0897-4cfd-9aa3-53c8be041d6a.ApplicableTargets: [10.10.20.178]Template Deployemnt Id: ac6a4be1-14d6-4437-a763-36cc5c0f6154",
+  "startTime": "",
+  "endTime": "",
+  "duration": "0 seconds"
+}
+
+All deployments submitted.
+(catalyst) alexw@alex-m1-max catalyst % 
